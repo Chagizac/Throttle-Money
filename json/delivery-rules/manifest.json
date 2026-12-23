@@ -1,9 +1,12 @@
 {
   "schemaVersion": 1,
   "rulesVersion": "2026.12.24.1",
-  "generatedAt": "2026-12-24T01:54:01.947+09:00",
+  "generatedAt": "2026-12-24T02:10:50.812+09:00",
   "minAppVersion": "5.3.3",
-  "dataUrl": "https://chagizac.github.io/Throttle-Money/json/delivery-rules/rules-2026.12.24.1.json",
-  "sha256": "f59c8432a2b9efe976fcf9888e179cd9aabed850358095feb9d3f79c64f8eca3",
+  "dataUrl": "https://chagizac.github.io/Throttle-Money/json/delivery-rules/rules-2026.12.24.1.enc.json",
+  "encrypted": true,
+  "encryptionAlgorithm": "AES-256-GCM",
+  "sha256": "99bfa356128192977bec5c4ac9f75698d7f3b2d6e7140d4accada6d1f5bcbf77",
+  "plaintextSha256": "f59c8432a2b9efe976fcf9888e179cd9aabed850358095feb9d3f79c64f8eca3",
   "platformCount": 2
 }
